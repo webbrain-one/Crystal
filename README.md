@@ -1,3 +1,5 @@
+
+
 ### What is Crystal?
 Crystal is a UWP application development framework I use for my own projects. It essentially a way for me to get started quickly and not have to get my hands dirty. Batteries are not included. Use at your own risk!
 
@@ -27,7 +29,7 @@ Crystal provides support for MVVM, Navigation, Suspension/Resurrection (as per t
 - Messaging between ViewModels
 - Prelimenary Multi-Window support
 - Various miscellaneous converters such as:
-    - BooleanToVisbilityConverter
+    - BooleanToVisibilityConverter
     - InverseBooleanToVisibilityConverter
     - BooleanToInverseBooleanConverter
     - RelativeTimeConverter
